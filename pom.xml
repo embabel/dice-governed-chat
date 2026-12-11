@@ -16,7 +16,7 @@
 
     <properties>
         <java.version>21</java.version>
-        <dice.version>0.5.0-SNAPSHOT</dice.version>
+        <dice.version>0.6.0-SNAPSHOT</dice.version>
         <embabel-agent.version>1.5.4</embabel-agent.version>
     </properties>
 

@@ -23,7 +23,7 @@ The review shows the current and proposed wording alongside the [original eviden
 
 ## Run locally
 
-Use Java 21, Bun, and Node.js 22.12 or later. The server resolves DICE `0.5.0-SNAPSHOT` from the Embabel snapshot repository and Embabel Agent `1.5.4`. The app uses the published DICE snapshot because it needs the scoped store and durable history APIs.
+Use Java 21, Bun, and Node.js 22.12 or later. The server resolves DICE `0.6.0-SNAPSHOT` from the Embabel snapshot repository and Embabel Agent `1.5.4`. The app uses the published DICE snapshot because it needs the scoped store and durable history APIs.
 
 Build the workbench and its server together.
 
